@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "459429342912",
+    "project_id": "lizaflorist-app",
+    "storage_bucket": "lizaflorist-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459429342912:android:eff1e92817a64c24334725",
+        "android_client_info": {
+          "package_name": "com.example.lizaflorist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0JBTV3Kv7xxjaXwg4IqqQlOdnOh-U6So"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
